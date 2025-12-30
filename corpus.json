@@ -1,0 +1,11 @@
+{
+  "path": "timor-leste/national/caselaw",
+  "name": "Timor-Leste: case law",
+  "language": "pt",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "tl/national/caselaw",
+  "coverage": "55 decisions of the Tribunal de Recurso and its Câmara de Contas as officially published (Jornal da República, Ministry of Justice collection, tribunais.tl), one file and one commit each, dated the day of the decision",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
