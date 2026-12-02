@@ -8,4 +8,4 @@ Decisions of the courts of Timor-Leste, one file per decision and one commit per
 
 Cases about children, family and sexual offences are left out, and so are the directives, resolutions and minutes of the Conselho Superior da Magistratura Judicial, which are not decisions.
 
-Private repository. Legislation is in [lexifina/timor-leste-law](https://github.com/lexifina/timor-leste-law). Licence: [`LICENSE`](LICENSE).
+Legislation is in [lexifina/timor-leste-law](https://github.com/lexifina/timor-leste-law). Licence: [`LICENSE`](LICENSE).

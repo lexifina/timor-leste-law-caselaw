@@ -8,4 +8,4 @@ Decisões dos tribunais de Timor-Leste, um ficheiro por decisão e um commit por
 
 Ficam de fora os processos sobre crianças, família e crimes sexuais, e as diretivas, resoluções e atas do Conselho Superior da Magistratura Judicial, que não são decisões.
 
-Repositório privado. O direito legislado está em [lexifina/timor-leste-law](https://github.com/lexifina/timor-leste-law). Licença: [`LICENSE`](LICENSE).
+O direito legislado está em [lexifina/timor-leste-law](https://github.com/lexifina/timor-leste-law). Licença: [`LICENSE`](LICENSE).
